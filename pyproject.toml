@@ -1,0 +1,20 @@
+[project]
+name = "trip-splitter"
+version = "0.1.0"
+description = "An MCP server for tracking, splitting, and settling shared trip expenses among group members."
+
+readme = "README.md"
+authors = [
+    { name = "polisettyram", email = "rampolisetty29@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp==4.1.8",
+]  
+
+[project.scripts]
+trip-splitter = "trip_splitter.server:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
