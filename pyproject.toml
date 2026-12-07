@@ -10,6 +10,9 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "fastmcp==4.1.8",
+    "httpx2>=2.16.0",
+    "psycopg[binary]>=3.3.9",
+    "starlette>=1.10.0",
 ]  
 
 [project.scripts]
@@ -18,3 +21,5 @@ trip-splitter = "trip_splitter.server:main"
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
+[tool.uv.build-backend]
+module-root = "src"
